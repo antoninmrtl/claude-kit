@@ -1,0 +1,37 @@
+{
+  "name": "mes-skills",
+  "description": "Les skills Claude Code d'Antonin, rangés par usage (code, design, montage, écriture).",
+  "owner": { "name": "antoninmrtl" },
+  "plugins": [
+    {
+      "name": "mattpocock-skills",
+      "description": "Catégorie code : les 56 skills de Matt Pocock (codebase-design, tdd, diagnosing-bugs…). Source d'origine, toujours à jour (licence MIT).",
+      "category": "code",
+      "source": { "source": "github", "repo": "mattpocock/skills" }
+    },
+    {
+      "name": "code-design",
+      "description": "Catégorie code/design : mon style d'interface « appli Apple iOS 26 ».",
+      "category": "code",
+      "source": "./plugins/code/design"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "Catégorie code/design : audit et conseils UI/UX de nextlevelbuilder (licence MIT).",
+      "category": "code",
+      "source": { "source": "github", "repo": "nextlevelbuilder/ui-ux-pro-max-skill" }
+    },
+    {
+      "name": "monteur",
+      "description": "Catégorie monteur : skills Remotion pour vidéos animées (TikTok, sous-titres, rendu MP4). Source d'origine remotion-dev/skills.",
+      "category": "monteur",
+      "source": { "source": "github", "repo": "remotion-dev/skills" }
+    },
+    {
+      "name": "ecriture",
+      "description": "Catégorie écriture : stop-slop (enlève les tournures « IA » des textes).",
+      "category": "ecriture",
+      "source": "./plugins/ecriture"
+    }
+  ]
+}
