@@ -1,4 +1,4 @@
-# mes-skills
+# claude-kit
 
 Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugins : chaque catégorie s'active seulement dans les projets qui en ont besoin.
 
@@ -11,7 +11,7 @@ Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugin
 
 ## Ajouter la marketplace (une fois)
 
-Dans Claude Code : `/plugin marketplace add antoninmrtl/mes-skills`
+Dans Claude Code : `/plugin marketplace add antoninmrtl/claude-kit`
 
 ## Activer une catégorie dans un projet
 
@@ -20,10 +20,10 @@ Fichier `.claude/settings.json` du projet :
 ```json
 {
   "extraKnownMarketplaces": {
-    "mes-skills": { "source": { "source": "github", "repo": "antoninmrtl/mes-skills" } }
+    "claude-kit": { "source": { "source": "github", "repo": "antoninmrtl/claude-kit" } }
   },
   "enabledPlugins": {
-    "code-design@mes-skills": true
+    "code-design@claude-kit": true
   }
 }
 ```

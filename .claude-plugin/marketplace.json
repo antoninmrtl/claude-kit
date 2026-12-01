@@ -1,5 +1,5 @@
 {
-  "name": "mes-skills",
+  "name": "claude-kit",
   "description": "Les skills Claude Code d'Antonin, rangés par usage (code, design, montage, écriture).",
   "owner": { "name": "antoninmrtl" },
   "plugins": [
