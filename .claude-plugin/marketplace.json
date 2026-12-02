@@ -1,10 +1,37 @@
 {
   "name": "claude-kit",
-  "description": "Les skills Claude Code d'Antonin, rangés par usage (code, design, montage, écriture, jeux).",
+  "description": "Les skills Claude Code d'Antonin, rangés par usage (common, code, design, montage, écriture, jeux).",
   "owner": {
     "name": "antoninmrtl"
   },
   "plugins": [
+    {
+      "name": "ponytail",
+      "description": "Catégorie common (activé partout) : Ponytail de Dietrich Gebert, mode « dev senior paresseux » : la solution la plus simple qui marche, YAGNI, pas d'abstraction inutile. Source d'origine, toujours à jour (licence MIT).",
+      "category": "common",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    {
+      "name": "egm",
+      "description": "Catégorie common (activé partout) : Elephant-Goldfish Model de Google : rédiger une spec avec le contexte, puis la faire relire par des agents « à mémoire de poisson rouge » qui n'ont pas vu la conversation (/egm-draft, /egm-review, /egm-lite). Source d'origine, toujours à jour (licence Apache 2.0).",
+      "category": "common",
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    },
+    {
+      "name": "unslop",
+      "description": "Catégorie code/design : unslop de Damir Sokolovsky, transforme une interface qui fait « générée par IA » en vrai design, passe par passe (/unslop). Source d'origine, toujours à jour (licence CC BY 4.0).",
+      "category": "code",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      }
+    },
     {
       "name": "mattpocock-skills",
       "description": "Catégorie code : les 56 skills de Matt Pocock (codebase-design, tdd, diagnosing-bugs…). Source d'origine, toujours à jour (licence MIT).",

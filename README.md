@@ -4,8 +4,9 @@ Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugin
 
 | Catégorie | Plugins à activer |
 |---|---|
+| **common** (partout) | `ponytail`, `egm` : activés une fois pour toutes dans `~/.claude/settings.json` (voir plus bas) |
 | code | `mattpocock-skills` |
-| code/design | `code-design`, `ui-ux-pro-max`, `anti-ia`, `impeccable` |
+| code/design | `code-design`, `ui-ux-pro-max`, `anti-ia`, `impeccable`, `unslop` |
 | monteur | `monteur` |
 | ecriture | `ecriture` |
 | jeux | `jeux` (voir `plugins/jeux/README.md`) |
@@ -25,6 +26,22 @@ Fichier `.claude/settings.json` du projet :
   },
   "enabledPlugins": {
     "code-design@claude-kit": true
+  }
+}
+```
+
+## Activer « common » dans tous les projets
+
+Dans le fichier utilisateur `~/.claude/settings.json` (et non celui d'un projet) :
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "claude-kit": { "source": { "source": "github", "repo": "antoninmrtl/claude-kit" } }
+  },
+  "enabledPlugins": {
+    "ponytail@claude-kit": true,
+    "egm@claude-kit": true
   }
 }
 ```
