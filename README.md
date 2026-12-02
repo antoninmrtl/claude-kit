@@ -5,7 +5,7 @@ Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugin
 | Catégorie | Plugins à activer |
 |---|---|
 | code | `mattpocock-skills` |
-| code/design | `code-design`, `ui-ux-pro-max` |
+| code/design | `code-design`, `ui-ux-pro-max`, `anti-ia`, `impeccable` |
 | monteur | `monteur` |
 | ecriture | `ecriture` |
 | jeux | `jeux` (voir `plugins/jeux/README.md`) |

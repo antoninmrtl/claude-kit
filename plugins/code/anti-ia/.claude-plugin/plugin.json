@@ -1,0 +1,6 @@
+{
+  "name": "anti-ia",
+  "version": "1.0.0",
+  "description": "Design qui ne fait pas « généré par IA » : frontend-design (Anthropic, Apache 2.0).",
+  "author": { "name": "antoninmrtl" }
+}

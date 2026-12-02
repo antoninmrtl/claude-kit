@@ -30,6 +30,21 @@
       }
     },
     {
+      "name": "anti-ia",
+      "description": "Catégorie code/design : frontend-design d'Anthropic, pour un design qui ne fait pas « généré par IA » (licence Apache 2.0).",
+      "category": "code",
+      "source": "./plugins/code/anti-ia"
+    },
+    {
+      "name": "impeccable",
+      "description": "Catégorie code/design : Impeccable de Paul Bakaus (anti « AI slop », 24 commandes /impeccable critique, polish, audit…). Source d'origine, toujours à jour (licence Apache 2.0).",
+      "category": "code",
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    {
       "name": "monteur",
       "description": "Catégorie monteur : skills Remotion pour vidéos animées (TikTok, sous-titres, rendu MP4). Source d'origine remotion-dev/skills.",
       "category": "monteur",
