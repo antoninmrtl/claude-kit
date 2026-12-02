@@ -1,0 +1,14 @@
+{
+  "name": "web-game-ad-manager-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference ad integration for browser games: placement gating, provider adapters, pause/resume contract, reward validation.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

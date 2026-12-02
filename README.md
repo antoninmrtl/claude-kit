@@ -8,6 +8,7 @@ Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugin
 | code/design | `code-design`, `ui-ux-pro-max` |
 | monteur | `monteur` |
 | ecriture | `ecriture` |
+| jeux | `jeux` (voir `plugins/jeux/README.md`) |
 
 ## Ajouter la marketplace (une fois)
 
