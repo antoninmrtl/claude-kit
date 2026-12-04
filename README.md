@@ -10,6 +10,7 @@ Mes skills Claude Code, rangés par usage. C'est une « marketplace » de plugin
 | monteur | `monteur` |
 | ecriture | `ecriture` |
 | jeux | `jeux` (voir `plugins/jeux/README.md`) |
+| diapo | `diapo` (à utiliser avec le skill pptx ; garder aussi `anti-ia` pour le style) |
 
 ## Ajouter la marketplace (une fois)
 

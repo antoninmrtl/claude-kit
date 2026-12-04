@@ -1,6 +1,6 @@
 {
   "name": "claude-kit",
-  "description": "Les skills Claude Code d'Antonin, rangés par usage (common, code, design, montage, écriture, jeux).",
+  "description": "Les skills Claude Code d'Antonin, rangés par usage (common, code, design, montage, écriture, jeux, diapo).",
   "owner": {
     "name": "antoninmrtl"
   },
@@ -91,6 +91,12 @@
       "description": "Catégorie jeux : 17 skills pour jeux web HTML5 (Phaser, prototype rapide, game feel, design de mini-jeux, équilibrage, tests, pubs et soumission Poki/CrazyGames, pixel art). Licences MIT/Apache-2.0 gardées.",
       "category": "jeux",
       "source": "./plugins/jeux"
+    },
+    {
+      "name": "diapo",
+      "description": "Catégorie diapo : diapo-pro (mon style d'oral sobre, compréhensible par tous, sans look IA, notes par orateur) + academic-pptx de Gabberflast (structure, titres-messages, test du « ghost deck », licence MIT).",
+      "category": "diapo",
+      "source": "./plugins/diapo"
     }
   ]
 }
