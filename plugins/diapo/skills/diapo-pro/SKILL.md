@@ -22,7 +22,7 @@ Complète le skill `pptx` (technique) et `academic-pptx` (structure). Ce skill f
   - Matrice de risques → tableau « le problème / notre solution / niveau avant / après » (Élevé, Moyen, Faible en couleur).
   - Budget → « sur 10 € dépensés, 4 € servent à… » + une barre découpée + d'où vient l'argent.
   - MOA / MOE → « le commanditaire » / « les organisateurs », le sigle en petit à côté.
-- Titres = la question ou l'idée de la diapo, en mots simples (« Où va l'argent ? », « Et si quelque chose se passe mal ? »).
+- Titres-messages (méthode academic-pptx) : une phrase qui dit ce qu'il faut retenir, en mots simples (« Loger et nourrir représente 42 % du budget », pas « Budget »). Lus à la suite, les titres racontent tout l'oral. Une seule ligne (≈ 45 caractères max à 26 pt).
 - Une idée par diapo, phrases courtes, pas de jargon sans explication.
 
 ## 3. Style sobre (anti « look IA »)
@@ -31,7 +31,7 @@ Relire aussi le skill `anti-ia` (frontend-design). Règles retenues :
 
 - Deux couleurs prises dans le sujet (ex. basket : bleu nuit + orange ballon) + gris. Pas d'arc-en-ciel par catégorie.
 - Fond blanc pour le contenu, foncé seulement pour le titre et la conclusion.
-- Polices : Bahnschrift (titres, gros chiffres) + Calibri (texte), présentes sur Windows. Pas Segoe UI ni Inter. Fournir aussi un PDF si l'oral se fait sur un autre ordinateur.
+- Polices : Franklin Gothic Medium (titres, gros chiffres, sans gras forcé) + Calibri (texte), présentes sur Windows. Refusées par Antonin : Segoe UI, Bahnschrift. Pas Inter. Fournir aussi un PDF si l'oral se fait sur un autre ordinateur.
 - Titres alignés à gauche, 26 pt ; texte ≥ 12–14 pt.
 - Interdit : cartes très arrondies, pastilles et ronds numérotés partout, ombres, sur-titres au-dessus des titres, listes « A · B · C », flèches « → » décoratives, numéros 01/02 quand ce n'est pas une suite, trait sous le titre.
 - Structurer avec l'alignement, l'espace et de fins traits gris entre les lignes (jamais au-dessus de la première), une seule zone grisée par diapo au plus.
